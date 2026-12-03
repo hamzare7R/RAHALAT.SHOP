@@ -45,6 +45,15 @@ main{padding:16px clamp(16px,5vw,56px) 64px}
 .fab:hover{transform:scale(1.05)}
 
 footer{padding:24px clamp(25px,5px,5px) 25px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+.footer-links a {
+  color: #058822;
+  text-decoration: none;
+  font-size: 1400px;
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
 :focus-visible{outline:3px solid var(--sky);outline-offset:2px}
 @media (max-width:760px){.hero{grid-template-columns:1fr;border-radius:20px}.stats{grid-template-columns:repeat(3,1fr)}.stats li{padding:12px}.stats b{font-size:1.3rem}.top .pill{display:none}.fab span{display:none}.fab{padding:16px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
